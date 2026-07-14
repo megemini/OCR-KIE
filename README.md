@@ -1,5 +1,7 @@
 # OCR Key Information Extraction Dataset
 
+> Full dataset can be downloaded: https://modelscope.cn/datasets/megemini/OCR-KIE
+
 This project combines 7 different OCR datasets into a unified format for training and evaluating document information extraction models.
 
 ![](https://ai-studio-static-online.cdn.bcebos.com/03cd12faa9f94b95b6c1d89d2f6f83d933ee2a2d717248f494c3de5cded14c84)

@@ -1,5 +1,7 @@
 # OCR 关键信息提取数据集
 
+> 数据集下载地址: https://modelscope.cn/datasets/megemini/OCR-KIE
+
 本项目将 7 个不同的 OCR 数据集整合为统一格式，用于训练和评估文档信息提取模型。
 
 ![](https://ai-studio-static-online.cdn.bcebos.com/03cd12faa9f94b95b6c1d89d2f6f83d933ee2a2d717248f494c3de5cded14c84)
