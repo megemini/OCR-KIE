@@ -384,8 +384,8 @@ This is the **default algorithm for the training set** in `xfund_resize.py`. Den
 
 | Scenario | Algorithm | Rationale |
 |----------|-----------|-----------|
-| Clean scanned docs with GT char count | **Density** | Fastest, most accurate for this case |
-| No char count available | **Density** (auto-estimate) | Connected components provide reasonable estimate |
+| Monochrome docs with GT char count | **Density** | Fastest, most accurate for this case |
+| Monochrome docs with no char count available | **Density** (auto-estimate) | Connected components provide reasonable estimate |
 | Natural scene text, variable fonts | **SWT** | Measures stroke width directly, ignores background |
 | Mixed document types, production | **Hybrid** | Best safety, combines both approaches |
 | Validation / test sets | **Simple proportional** | Use median scale from training set |
